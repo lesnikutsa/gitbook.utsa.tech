@@ -13,7 +13,7 @@ systemctl stop doli
 
 cd $HOME/doli
 git fetch --all --tags
-git checkout v6.46.2
+git checkout v6.46.3
 cargo build --release -p doli-node -p doli-cli
 
 cp $HOME/doli/target/release/doli-node /usr/local/bin/doli-node

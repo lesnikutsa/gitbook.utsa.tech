@@ -157,24 +157,27 @@ dorad version --long | grep -e version -e commit
 systemctl restart dorad && journalctl -u dorad -f -o cat
 ```
 
-## UPD 🕊 on v1.1.0 (Update Height: 18223900)
+## UPD 🕊 on v1.1.1 (Update Height: 18223900)
 
 ```shell
-cd
-rm -rf doravota
-git clone https://github.com/DoraFactory/doravota && cd doravota
-git checkout v1.1.0
-make build
+cd $HOME/doravota/build/
+curl -fL -o dorad-v1.1.1-linux-amd64 \
+  https://github.com/DoraFactory/doravota/releases/download/v1.1.1-binaries/dorad-v1.1.1-linux-amd64 &&
+echo 'ae25afbece7953b8e988316e1536f800819f12b66c9ec4ac25b9bf9b9341b9fe  dorad-v1.1.1-linux-amd64' | sha256sum -c - &&
+chmod +x dorad-v1.1.1-linux-amd64 &&
+./dorad-v1.1.1-linux-amd64 version --long 2>&1 | grep -E '^(version|commit):'
 
-$HOME/doravota/build/dorad version --long
-# version: 1.1.0
-# commit: ""
+#dorad-v1.1.1-linux-amd64: OK
+#commit: 2b2cc79a339f82d0351fed125bcdbdbc65f75f9e
+#version: v1.1.1
 
-# ПОСЛЕ ОСТАНОВКИ СЕТИ НА НУЖНОМ БЛОКЕ!!!
+
+# AFTER THE NETWORK IS STOPPED ON THE REQUIRED BLOCK!!!
 systemctl stop dorad
-mv $HOME/doravota/build/dorad $(which dorad)
+mv $HOME/doravota/build/dorad-v1.1.1-linux-amd64 $(which dorad)
 dorad version --long | grep -e version -e commit
 # 
 
 systemctl restart dorad && journalctl -u dorad -f -o cat
 ```
+

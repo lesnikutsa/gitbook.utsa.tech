@@ -8,7 +8,7 @@
 
 #### UPD 🕊 00417a1be97b9a311d9669ae7aa9585b277ee594
 
-Height: 113000
+**Height: 113000**
 
 ```shell
 systemctl stop gnoland
@@ -27,7 +27,7 @@ systemctl restart gnoland && journalctl -u gnoland -f -o cat
 
 #### UPD 🕊 e75fef82c02876a4df92ad6e325c5479b9532168
 
-Height: 162200
+**Height: 162200**
 
 ```shell
 systemctl stop gnoland
@@ -106,6 +106,29 @@ VERSION=v1.8.0 make -C gno.land install.gnoland install.gnokey
 gnoland version
 gnokey version
 # gnoland version: v1.8.0
+
+systemctl restart gnoland && journalctl -u gnoland -f -o cat
+```
+
+#### UPD 🕊 v1.8.1
+
+**Height:**&#x20;
+
+```shell
+systemctl stop gnoland
+
+cd $HOME/gno
+git fetch --all --tags
+git checkout v1.8.1
+
+git rev-parse HEAD
+#
+
+VERSION=v1.8.0 make -C gno.land install.gnoland install.gnokey
+
+gnoland version
+gnokey version
+# gnoland version: v1.8.1
 
 systemctl restart gnoland && journalctl -u gnoland -f -o cat
 ```

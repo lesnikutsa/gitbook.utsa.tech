@@ -47,7 +47,7 @@ nano $HOME/.worrell/validator.json
   
   # send transaction
 worrelld tx staking create-validator $HOME/.worrell/validator.json \
-  --from <wallet_name> --chain-id worrell-testnet-1 --gas auto --gas-adjustment 1.3 --fees 20000uworrell -y
+  --from <wallet_name> --chain-id worrell-testnet-2 --gas auto --gas-adjustment 1.3 --fees 20000uworrell -y
 ```
 
 {% hint style="danger" %}

@@ -22,12 +22,12 @@ worrelld comet unsafe-reset-all --home $HOME/.worrell --keep-addr-book
 
 ```shell
 # add peer
-peers="0c9230beae58f3c1926ae6f61d8ecaafe1242a9b@65.21.136.112:56656"
+peers=""
 sed -i.bak -e "s/^persistent_peers *=.*/persistent_peers = \"$peers\"/" $HOME/.worrell/config/config.toml
 ```
 
 ```shell
-SNAP_RPC=https://t-worrell.rpc.utsa.tech:443
+SNAP_RPC=https://:443
 
 LATEST_HEIGHT=$(curl -s $SNAP_RPC/block | jq -r .result.block.header.height); \
 BLOCK_HEIGHT=$((LATEST_HEIGHT - 100)); \

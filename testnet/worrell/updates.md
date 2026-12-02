@@ -24,7 +24,7 @@ curl -s localhost:$PORT/consensus_state | jq '.result.round_state.height_vote_se
 Updates are available for information. Boot via State sync or Snapshot to avoid installing all updates. In this case, you must use the actual version of the binary file and genesis
 {% endhint %}
 
-## UPD 🕊 on v0.1.3 (Update Height: 1186000)
+## UPD 🕊 on v (Update Height: )
 
 <pre class="language-shell"><code class="lang-shell"><strong>cd $HOME/worrell
 </strong>mkdir -p $HOME/worrell/build

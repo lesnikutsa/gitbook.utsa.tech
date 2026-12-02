@@ -43,47 +43,45 @@ go version
 
 ```shell
 git clone https://github.com/worrellchain/worrell && cd worrell
-git checkout v0.1.3
+git checkout v0.2.0
 make install
 
 worrelld version --long
-# version: v0.1.3
-# commit: a914f444004df7514ee909c4fa2e66a942059ca6
+# version: v0.2.0
+# commit: 5523bf67c81e40587d06a67fb14af9bf278e4ab1
 ```
 
 #### We initialize the node to create the necessary configuration files
 
 ```shell
-worrelld init UTSA_guide --chain-id worrell-testnet-1
+worrelld init UTSA_guide --chain-id worrell-testnet-2
 ```
 
 #### Download Genesis
 
 ```shell
-wget -O $HOME/.worrell/config/genesis.json "https://raw.githubusercontent.com/worrellchain/networks/refs/heads/main/worrell-testnet-1/genesis.json"
+wget -O $HOME/.worrell/config/genesis.json "https://raw.githubusercontent.com/worrellchain/networks/main/worrell-testnet-2/genesis.json"
 
 sha256sum ~/.worrell/config/genesis.json
-#a81c507b12ba0678c3172394ff4bb03e1c3db60050cc5568c127a24ec19378fd
+#ed4555669ba42158ee97a59d9f4b527f8491833848a3e2440d38d127f89a018a
 ```
 
 #### At this stage, we can download the address book
 
 ```shell
-wget -O $HOME/.worrell/config/addrbook.json "https://share103.utsa.tech/worrell/addrbook.json"
+#wget -O $HOME/.worrell/config/addrbook.json "https://share103.utsa.tech/worrell/addrbook.json"
 ```
 
 #### Set up node configuration
 
 ```shell
-sed -i.bak -e "s/^chain-id *=.*/chain-id = \"worrell-testnet-1\"/;" ~/.worrell/config/client.toml
+sed -i.bak -e "s/^chain-id *=.*/chain-id = \"worrell-testnet-2\"/;" ~/.worrell/config/client.toml
 sed -i.bak -e "s/^keyring-backend *=.*/keyring-backend = \"os\"/;" ~/.worrell/config/client.toml
 sed -i.bak -e "s/^minimum-gas-prices *=.*/minimum-gas-prices = \"0.025uworrell\"/;" ~/.worrell/config/app.toml
 external_address=$(wget -qO- eth0.me)
 sed -i.bak -e "s/^external_address *=.*/external_address = \"$external_address:26656\"/" $HOME/.worrell/config/config.toml
-peers="bb9164c1bd9ed9ff2c0fd9e09b23285698e231de@164.68.98.186:26656,40128ea31b1cfb5d4b24fc9e32ee0c468586c983@worrell-testnet-peer.itrocket.net:12656"
-sed -i.bak -e "s/^persistent_peers *=.*/persistent_peers = \"$peers\"/" $HOME/.worrell/config/config.toml
-seeds=""
-sed -i.bak -e "s/^seeds =.*/seeds = \"$seeds\"/" $HOME/.worrell/config/config.toml
+PEERS=$(curl -s https://raw.githubusercontent.com/worrellchain/networks/main/worrell-testnet-2/peers.txt | paste -sd, -)
+sed -i "s|^persistent_peers = .*|persistent_peers = \"$PEERS\"|" $HOME/.worrell/config/config.toml
 sed -i -e "s/^filter_peers *=.*/filter_peers = \"true\"/" $HOME/.worrell/config/config.toml
 ```
 

@@ -96,3 +96,19 @@ sed -i "s/^timeout_commit *=.*/timeout_commit = \"$timeout_commit\"/" $HOME/.dym
 
 systemctl restart dymd && journalctl -u dymd -f -o cat
 ```
+
+## UPD 🕊 on v4.0.3 (Update Height: )
+
+```shell
+cd $HOME/dymension/build
+wget https://github.com/dymensionxyz/dymension/releases/download/v4.0.3/dymension_Linux_amd64.tar.gz
+sha256sum dymension_Linux_amd64.tar.gz
+# 13ae6e2652e578d1a3ce925b799f499f4cf77f4e7d0847e89f87c4486b1e2321
+
+tar -xvf dymension_Linux_amd64.tar.gz
+chmod +x dymd 
+$HOME/dymension/build/dymd version --long | grep -e version -e commit
+
+mv dymd $(which dymd)
+systemctl restart dymd && journalctl -u dymd -f -o cat
+```

@@ -122,9 +122,9 @@ git fetch --all --tags
 git checkout v1.8.1
 
 git rev-parse HEAD
-#
+#296f29ac3a70e2110bdc84c0975aa43625b31132
 
-VERSION=v1.8.0 make -C gno.land install.gnoland install.gnokey
+VERSION=v1.8.1 make -C gno.land install.gnoland install.gnokey
 
 gnoland version
 gnokey version

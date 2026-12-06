@@ -181,3 +181,21 @@ dorad version --long | grep -e version -e commit
 systemctl restart dorad && journalctl -u dorad -f -o cat
 ```
 
+## UPD 🕊 on v1.2.0 (Update Height: 18600000)
+
+```shell
+cd $HOME/doravota/build/
+curl -fL -o dorad "https://github.com/DoraFactory/doravota/releases/download/v1.2.0-binaries/dorad-v1.2.0-linux-amd64"
+chmod +x dorad
+$HOME/doravota/build/dorad version --long 2>&1 | grep -E '^(version|commit):'
+#version: v1.2.0
+#commit: 2fb75305255738820f2fe723a2cb5e65d806a201
+
+# AFTER THE NETWORK IS STOPPED ON THE REQUIRED BLOCK!!!
+systemctl stop dorad
+mv $HOME/doravota/build/dorad $(which dorad)
+dorad version --long | grep -e version -e commit
+# 
+
+systemctl restart dorad && journalctl -u dorad -f -o cat
+```

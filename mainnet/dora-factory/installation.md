@@ -33,11 +33,11 @@ go version
 
 ```shell
 git clone https://github.com/DoraFactory/doravota && cd doravota
-git checkout v1.1.0
+git checkout v1.2.0
 make install
 
 dorad version --long | grep -e version -e commit -e build
-# version: 1.1.0
+# version: 1.2.0
 # commit: ""
 ```
 

@@ -24,17 +24,21 @@ curl -s localhost:$PORT/consensus_state | jq '.result.round_state.height_vote_se
 Updates are available for information. Boot via State sync or Snapshot to avoid installing all updates. In this case, you must use the actual version of the binary file and genesis
 {% endhint %}
 
-## UPD 🕊 on v (Update Height: )
+## UPD 🕊 on v0.2.1 (Update Height: 534400)
 
-<pre class="language-shell"><code class="lang-shell"><strong>cd $HOME/worrell
-</strong>mkdir -p $HOME/worrell/build
-git pull
-git checkout v0.1.3
-GOTOOLCHAIN=go1.26.5 GOBIN=$HOME/worrell/build make install
+```shell
+mkdir -p $HOME/worrell/build
+cd $HOME/worrell/build
+wget https://github.com/worrellchain/worrell/releases/download/v0.2.1/v0.2.1_linux_amd64.tar.gz
+sha256sum $HOME/worrell/build/v0.2.1_linux_amd64.tar.gz
+#3c6102d7c6da9fe7fe6606e66035c55458d5318619bd3994c84b2b208706ce68
+
+tar -xzf v0.2.1_linux_amd64.tar.gz
+rm v0.2.1_linux_amd64.tar.gz
 
 $HOME/worrell/build/worrelld version --long | grep -e version -e commit
-# version: v0.1.3
-# commit: a914f444004df7514ee909c4fa2e66a942059ca6
+# version: v0.2.1
+# commit: e2af4dc8e1c66d21cc5525af34cd8f22b6f63eb6
 
 # AFTER STOPPING THE NETWORK ON THE REQUIRED BLOCK!!!
 systemctl stop worrelld
@@ -42,5 +46,5 @@ mv $HOME/worrell/build/worrelld $HOME/go/bin/worrelld
 worrelld version --long | grep -e version -e commit
 #
 
-systemctl restart worrelld &#x26;&#x26; journalctl -u worrelld -f -o cat
-</code></pre>
+systemctl restart worrelld && journalctl -u worrelld -f -o cat
+```

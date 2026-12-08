@@ -43,12 +43,12 @@ go version
 
 ```shell
 git clone https://github.com/worrellchain/worrell && cd worrell
-git checkout v0.2.0
+git checkout v0.2.1
 make install
 
 worrelld version --long
-# version: v0.2.0
-# commit: 5523bf67c81e40587d06a67fb14af9bf278e4ab1
+# version: v0.2.1
+# commit: e2af4dc8e1c66d21cc5525af34cd8f22b6f63eb6
 ```
 
 #### We initialize the node to create the necessary configuration files

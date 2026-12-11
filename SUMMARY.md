@@ -136,6 +136,10 @@
   * [⌚ Updates](other-networks/canton-network/updates.md)
   * [⚙️ Useful commands](other-networks/canton-network/useful-commands.md)
   * [⚙️ Data backup](other-networks/canton-network/data-backup.md)
+* [DOLI](other-networks/doli/README.md)
+  * [💻 Installation](other-networks/doli/installation.md)
+  * [💻 Useful commands](other-networks/doli/useful-commands.md)
+  * [📬 Updates](other-networks/doli/updates.md)
 * [GenLayer](other-networks/genlayer/README.md)
   * [💻 Installation](other-networks/genlayer/installation.md)
   * [📡 Creating a validator](other-networks/genlayer/creating-a-validator.md)
@@ -143,10 +147,6 @@
   * [🛡️ Monitoring & Security](other-networks/genlayer/monitoring-and-security.md)
   * [⚙️ Useful commands](other-networks/genlayer/useful-commands.md)
   * [💾 Backup & Recovery](other-networks/genlayer/backup-and-recovery.md)
-* [DOLI](other-networks/doli/README.md)
-  * [💻 Installation](other-networks/doli/installation.md)
-  * [💻 Useful commands](other-networks/doli/useful-commands.md)
-  * [📬 Updates](other-networks/doli/updates.md)
 
 ## ARCHIVE
 

@@ -590,3 +590,25 @@ mv $HOME/nibiru/nibid $HOME/go/bin/
 
 systemctl restart nibid && journalctl -u nibid -f -o cat
 ```
+
+## UPD 🕊 on 2.25.0 (Update Height: 52109402)
+
+pebbledb!!!
+
+```shell
+cd $HOME/nibiru
+
+wget https://github.com/NibiruChain/nibiru/releases/download/v2.25.0/nibid_2.25.0_linux_amd64.tar.gz
+tar -zxvf nibid_2.25.0_linux_amd64.tar.gz
+chmod +x ./nibid
+rm nibid_2.25.0_linux_amd64.tar.gz
+
+$HOME/nibiru/nibid version --long | grep -e version -e commit
+# version: 2.25.0
+# commit: 897a4ad45aac65eb2ec992eca8a13cc3cd29d2dc
+
+systemctl stop nibid
+mv $HOME/nibiru/nibid $HOME/go/bin/
+
+systemctl restart nibid && journalctl -u nibid -f -o cat
+```

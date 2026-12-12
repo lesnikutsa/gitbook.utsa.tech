@@ -26,12 +26,12 @@ go version
 ## Node installation
 
 ```shell
-curl -s https://get.nibiru.fi/@v2.23.0! | bash
+curl -s https://get.nibiru.fi/@v2.25.0! | bash
 mv /usr/local/bin/nibid $HOME/go/bin
 ​
 $HOME/nibiru/nibid version --long | grep -e version -e commit
-# version: 2.23.0
-# commit: 2a0ed1446bba9d2f76a4338270f135d433c2694b
+# version: 2.25.0
+# commit: 897a4ad45aac65eb2ec992eca8a13cc3cd29d2dc
 ```
 
 #### We initialize the node to create the necessary configuration files

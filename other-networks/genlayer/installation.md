@@ -13,7 +13,8 @@ apt update && apt upgrade -y
 ```
 
 ```shell
-apt install curl build-essential git wget jq make gcc tmux htop nvme-cli pkg-config libssl-dev libleveldb-dev tar clang bsdmainutils ncdu unzip libleveldb-dev ca-certificates python3 musl patchelf docker.io docker-compose-v2
+apt update && apt upgrade -y
+apt install curl build-essential git wget jq make gcc nano tmux htop nvme-cli pkg-config libssl-dev libleveldb-dev tar clang bsdmainutils ncdu unzip ca-certificates python3 musl patchelf docker.io docker-compose-v2 -y
 systemctl enable --now docker
 python3 --version
 docker compose version

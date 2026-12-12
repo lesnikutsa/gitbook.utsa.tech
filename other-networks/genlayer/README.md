@@ -12,7 +12,7 @@ description: >-
 * **Portal:**  [https://portal.genlayer.foundation/](https://portal.genlayer.foundation/)
 * **Explorer:**  [**https://explorer.utsa.tech/networks/genlayer-clarke-testnet**](https://explorer.utsa.tech/networks/genlayer-clarke-testnet)
 * **Docs:** [https://docs.genlayer.com](https://docs.genlayer.com)
-* **Guide (RU)**:&#x20;
+* **Guide (RU)**: [https://teletype.in/@lesnik13utsa/RlIOQBZpmgm](https://teletype.in/@lesnik13utsa/RlIOQBZpmgm)
 
 ## **Details**
 

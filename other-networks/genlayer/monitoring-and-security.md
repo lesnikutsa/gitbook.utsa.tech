@@ -23,6 +23,30 @@ The ops API is local to this guide. A healthy HTTP response alone is not proof o
 | genvm.web / webdriver.render | Web module and browser render       |
 | node.disk                    | Free disk space                     |
 
+### GenLayer Foundation — Grafana monitoring
+
+Centralized monitoring is an important part of the Clarke validator onboarding process. It allows the GenLayer team to verify your node's uptime, synchronization, health and performance.
+
+To configure monitoring:
+
+1. Open your private Telegram group connected to Deckard
+2. Ask Deckard to provide the Grafana monitoring credentials and configuration instructions
+3. If requested, provide only your public encryption key to receive the credentials securely
+4. Configure Grafana Alloy using the credentials provided by Deckard
+5. Set the network name to `clarke` and use your own validator name and Validator Wallet address
+6. Verify that both metrics and logs are successfully delivered to the Foundation's monitoring system
+7. Ask Deckard to verify your node and request the additional testnet GEN required for validator staking
+
+Use the following command in your Telegram group to check your validator status:
+
+`/status`
+
+Official monitoring guide:
+
+[https://docs.genlayer.com/validators/monitoring](https://docs.genlayer.com/validators/monitoring)
+
+**Important:** Keep your Grafana credentials private. Do not expose the metrics endpoint, Alloy interface or WebDriver to the public internet
+
 ### Logs and WebDriver
 
 ```bash

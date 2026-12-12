@@ -1,5 +1,32 @@
 # 📡 Creating a validator
 
+### Registration and testnet tokens
+
+Before creating a validator, register on the official GenLayer Portal:
+
+[https://portal.genlayer.foundation/](https://portal.genlayer.foundation/)
+
+1. Select the Validator path and complete your operator profile.
+2. Create a private Telegram group and add the Deckard GenLayer Agent using the link provided in the Portal.
+3. Generate a binding code in the Portal.
+4. Send the following command to your Telegram group:
+
+`/bind YOUR_CODE`
+
+5. Follow the onboarding instructions provided by Deckard and link your owner wallet
+
+#### Getting testnet GEN
+
+Official faucet:
+
+[https://testnet-faucet.genlayer.foundation/](https://testnet-faucet.genlayer.foundation/)
+
+The public faucet provides a limited amount of GEN for testing and gas fees. To obtain the additional GEN required for validator staking, follow the official validator onboarding process through Deckard.
+
+You will also need to configure centralized Grafana monitoring and verify that your node is running correctly.
+
+Never share your private keys, seed phrases or keystore passwords with anyone, including Telegram bots
+
 ### Understand the three addresses
 
 | Address          | Purpose                                                                         |

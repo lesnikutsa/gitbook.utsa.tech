@@ -43,12 +43,18 @@ go version
 
 ```shell
 git clone https://github.com/luxaecosystem/luxa-chain && cd luxa-chain
-git checkout v1.0.0
+git checkout v2.0.0
 make install
-luxad version --long
 
-# version: v1.0.0
-# commit: ee7cb271c4770fa6435aec937ffe513a082998a7
+mkdir -p $HOME/.luxa/lib/v2.0.0
+cp "$(go list -m -f '{{.Dir}}' github.com/CosmWasm/wasmvm/v2)/internal/api/libwasmvm.x86_64.so" \
+$HOME/.luxa/lib/v2.0.0/
+sha256sum $HOME/.luxa/lib/v2.0.0/libwasmvm.x86_64.so
+# bfd7157b96028037eb1bdf82b2b7cbf4ebd38a5ab6b1336f0d35c73cf569c783
+
+luxad version --long
+# version: v2.0.0
+# commit: be7020e20dac15a893445b51dd1747c4f9380bec
 ```
 
 #### We initialize the node to create the necessary configuration files
@@ -121,6 +127,7 @@ After=network-online.target
 
 [Service]
 User=$USER
+Environment="LD_LIBRARY_PATH=$HOME/.luxa/lib/v2.0.0"
 ExecStart=$(which luxad) start
 Restart=on-failure
 RestartSec=3

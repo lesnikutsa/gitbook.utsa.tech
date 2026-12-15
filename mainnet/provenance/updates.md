@@ -269,3 +269,33 @@ rm provenance-linux-amd64-v1.31.0.zip
 
 systemctl restart provenanced && journalctl -u provenanced -f -o cat
 ```
+
+## UPD 🕊 on v1.32.1 (Update Height: 35324555)
+
+```bash
+export PIO_HOME=~/.provenanced
+cd $HOME/provenance
+git pull
+git checkout v1.32.1
+
+make build
+$HOME/provenance/build/provenanced version --long | grep -e version -e commit
+# v1.32.1
+# commit: bace73a3
+
+# LIBWASM
+wget https://github.com/provenance-io/provenance/releases/download/v1.32.1/provenance-linux-amd64-v1.32.1.zip
+unzip provenance-linux-amd64-v1.32.1.zip
+
+# AFTER THE NETWORK IS STOPPED ON THE REQUIRED BLOCK!!!
+systemctl stop provenanced
+cp $HOME/provenance/bin/libwasmvm.x86_64.so /root/go/bin/
+mv $HOME/provenance/build/provenanced $(which provenanced)
+provenanced version --long | grep -e version -e commit
+# 
+
+rm -r $HOME/provenance/bin
+rm provenance-linux-amd64-v1.32.1.zip
+
+systemctl restart provenanced && journalctl -u provenanced -f -o cat
+```

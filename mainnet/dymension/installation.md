@@ -29,12 +29,12 @@ go version
 
 ```shell
 git clone https://github.com/dymensionxyz/dymension && cd dymension
-git checkout v4.0.3
+git checkout v4.0.4
 make install
 
 dymd version --long | grep -e version -e commit
-# version: 6070235a6513ce8416625f2f378632c2003ef9b9
-# commit: v4.0.3
+# version: v4.0.4
+# commit: 1e27c2e8934a2f230fd9bef0255b1296f0ba2d63
 ```
 
 #### We initialize the node to create the necessary configuration files

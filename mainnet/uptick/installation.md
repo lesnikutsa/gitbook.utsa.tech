@@ -27,14 +27,14 @@ go version
 
 ```shell
 git clone https://github.com/UptickNetwork/uptick && cd uptick
-git checkout v0.5.0
+git checkout v0.5.1-t2
 make build -B
 
 mv $HOME/uptick/build/uptickd $HOME/go/bin/
 
 uptickd version --long | grep -e version -e commit -e build_tags
-# version: v0.5.0
-# commit: 937ceef556181a68498d29ca21208d7172101653
+# version: v0.5.1-t2
+# commit: 1eeef15cdf4d6c5e1031afd47c951cb096b6a823
 ```
 
 #### We initialize the node to create the necessary configuration files

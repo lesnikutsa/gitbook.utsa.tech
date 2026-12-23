@@ -84,9 +84,9 @@ sed -i.bak -e "s/^keyring-backend *=.*/keyring-backend = \"os\"/;" ~/.luggom/con
 sed -i.bak -e "s/^minimum-gas-prices *=.*/minimum-gas-prices = \"1uluggom\"/;" ~/.luggom/config/app.toml
 external_address=$(wget -qO- eth0.me)
 sed -i.bak -e "s/^external_address *=.*/external_address = \"$external_address:26656\"/" $HOME/.luggom/config/config.toml
-peers="1530baa7b3a07e0cab8dc81c9c08fccc51a47471@62.146.183.122:26656,fe916a088ca2a5dc8193a73362545e915a471c55@192.168.2.244:26656,59078bfe531e91a286c533becccd7c64331a4ea6@65.108.229.19:26656,9fc59941ca96128890d7daf4b3c6d1275fa10d02@95.216.102.253:26656,5cb0e89a7478a8ac20c02dec1351b3ba5a455581@65.108.70.106:26606,6fc6df16aec87e4bc61c26caa96893f2b2125189@95.217.43.94:23656"
+peers=""
 sed -i.bak -e "s/^persistent_peers *=.*/persistent_peers = \"$peers\"/" $HOME/.luggom/config/config.toml
-seeds=""
+seeds="1530baa7b3a07e0cab8dc81c9c08fccc51a47471@62.146.183.122:26656"
 sed -i.bak -e "s/^seeds =.*/seeds = \"$seeds\"/" $HOME/.luggom/config/config.toml
 sed -i -e "s/^filter_peers *=.*/filter_peers = \"true\"/" $HOME/.luggom/config/config.toml
 ```

@@ -24,7 +24,7 @@ curl -s localhost:$PORT/consensus_state | jq '.result.round_state.height_vote_se
 Updates are available for information. Boot via State sync or Snapshot to avoid installing all updates. In this case, you must use the actual version of the binary file and genesis
 {% endhint %}
 
-## UPD 🕊 on testnet-2026-10-29 (Update Height: 140000)
+## UPD 🕊 on  (Update Height: )
 
 ```shell
 cd $HOME/Luggom

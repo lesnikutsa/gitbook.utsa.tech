@@ -42,30 +42,33 @@ go version
 ## Node installation
 
 ```shell
-git clone https://github.com/Luggom/Luggom && cd /root/Luggom
-wget -O $HOME/go/bin/luggomd https://github.com/Luggom/Luggom/releases/download/testnet-2026-11-19/luggomd
-luggomd version --long
-# version: testnet-2026-11-19
-# commit: 7fa7dfc
+git clone https://github.com/Luggom/Luggom_testnet0A.git $HOME/Luggom
+cd $HOME/Luggom
 
-sha256sum $HOME/go/bin/luggomd
-#3daae139402537890967ec6c67a3b9ab43b8d0e1d2a3911feaf4fd5f41eda7b2
+wget https://github.com/Luggom/Luggom_testnet0A/releases/download/testnet0a-final-1/luggomd-0a-r5.tar.gz
+tar -xzf luggomd-0a-r5.tar.gz luggomd
+sha256sum luggomd
+# f31c6fbad782edba1ba8cdedc3cc22061ad2beba275978bf81f300ac9a241c14
+
+chmod +x luggomd
+mv luggomd $HOME/go/bin/
+
+luggomd version --long
 ```
 
 #### We initialize the node to create the necessary configuration files
 
 ```shell
-luggomd init UTSA_guide --chain-id luggom-test01
+luggomd init UTSA_guide --chain-id luggom-testnet0a
 ```
 
 #### Download Genesis
 
 ```shell
-wget -O $HOME/.luggom/config/genesis.json "https://github.com/Luggom/Luggom/releases/download/testnet-2026-11-19/genesis.json"
+wget -O $HOME/.luggom/config/genesis.json "https://github.com/Luggom/Luggom_testnet0A/releases/download/testnet0a-final-1/genesis.json"
 
-# Проверим генезис
 sha256sum ~/.luggom/config/genesis.json
-#ef2db215d3b79336e536e95ab71542bed33cc3e00375455cd05a1447e480134b
+#ac71cf7ed0e13ca362ebf1d63d4dcbc3e70a6b93ae39d5bb01e05a86bbe5c64b
 ```
 
 #### At this stage, we can download the address book
@@ -76,7 +79,7 @@ sha256sum ~/.luggom/config/genesis.json
 #### Set up node configuration
 
 ```shell
-sed -i.bak -e "s/^chain-id *=.*/chain-id = \"luggom-test01\"/;" ~/.luggom/config/client.toml
+sed -i.bak -e "s/^chain-id *=.*/chain-id = \"luggom-testnet0a\"/;" ~/.luggom/config/client.toml
 sed -i.bak -e "s/^keyring-backend *=.*/keyring-backend = \"os\"/;" ~/.luggom/config/client.toml
 sed -i.bak -e "s/^minimum-gas-prices *=.*/minimum-gas-prices = \"1uluggom\"/;" ~/.luggom/config/app.toml
 external_address=$(wget -qO- eth0.me)

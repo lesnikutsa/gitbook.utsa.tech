@@ -8,13 +8,13 @@ description: >-
 
 ## Links
 
-* **Web**: [https://luggom.com/?utm\_source=chatgpt.com](https://luggom.com/?utm_source=chatgpt.com)
+* **Web**: [https://luggom.com/](https://luggom.com/?utm_source=chatgpt.com)
 * **TG**: [https://t.me/+XRWgwPwvz4hkOTJh](https://t.me/+XRWgwPwvz4hkOTJh)
 * **Github**: [https://github.com/Luggom/Luggom/blob/main/TESTNET/VALIDATORS.en.md](https://github.com/Luggom/Luggom/blob/main/TESTNET/VALIDATORS.en.md)
 
 ## **Details**
 
-* **Network Chain ID**: luggom-test01
+* **Network Chain ID**: luggom-testnet0a
 * **Binary**: luggomd
 * **Denom**: uluggom
 * **Working directory**: .luggom

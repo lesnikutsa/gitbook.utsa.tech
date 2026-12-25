@@ -127,3 +127,24 @@ gnokey version
 
 systemctl restart gnoland && journalctl -u gnoland -f -o cat
 ```
+
+**UPD 🕊** v1.10.0-rc.1
+
+**Height 🕊** 2118000
+
+```bash
+systemctl stop gnoland
+
+cd $HOME/gno
+git fetch --all --tags
+git checkout v1.10.0-rc.1
+git rev-parse HEAD
+#0b32dcfaf72d7bd000599e5d4461e1c4c082ccde
+
+VERSION=v1.10.0-rc.1 make -C gno.land install.gnoland install.gnokey
+gnoland version
+gnokey version
+#
+
+systemctl restart gnoland && journalctl -u gnoland -f -o cat
+```

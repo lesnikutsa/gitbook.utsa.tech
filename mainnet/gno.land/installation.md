@@ -27,11 +27,11 @@ go version
 
 ```bash
 git clone https://github.com/gnolang/gno && cd $HOME/gno
-git checkout v1.9.0
+git checkout v1.10.0
 
-VERSION=v1.9.0 make -C gno.land install.gnoland install.gnokey
+VERSION=v1.10.0 make -C gno.land install.gnoland install.gnokey
 gnoland version
-# gnoland version: v1.9.0
+# gnoland version: v1.10.0
 gnokey --help
 ```
 

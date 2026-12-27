@@ -67,3 +67,27 @@ mucoind version --long | grep -e version -e commit
 
 systemctl restart mucoind && journalctl -u mucoind -f -o cat
 ```
+
+## UPD 🕊 on v0.11.0 (Update Height: 1618800)
+
+```shell
+cd $HOME/mucoin
+git fetch origin --tags
+git checkout v0.11.0
+git describe --tags --exact-match
+git rev-parse HEAD
+
+CGO_ENABLED=0 GOBIN=$HOME/mucoin/build make install
+
+$HOME/mucoin/build/mucoind version --long | grep -e version -e commit
+# version: v0.11.0
+# commit: d4a5baf0292723c3ced4377d76523af80b5dea7a
+
+# AFTER THE NETWORK IS STOPPED ON THE REQUIRED BLOCK!!!
+systemctl stop mucoind
+mv $HOME/mucoin/build/mucoind $(which mucoind)
+mucoind version --long | grep -e version -e commit
+# 
+
+systemctl restart mucoind && journalctl -u mucoind -f -o cat
+```

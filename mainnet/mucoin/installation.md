@@ -43,12 +43,12 @@ go version
 
 ```shell
 git clone https://github.com/dasgrid/mucoin && cd mucoin
-git checkout v0.10.0
+git checkout v0.11.0
 make install
 
 mucoind version --long
-# version: v0.10.0
-# commit: 0fc7e73420ff8435389582dec8ab3cef94d88d07
+# version: v0.11.0
+# commit: d4a5baf0292723c3ced4377d76523af80b5dea7a
 ```
 
 #### We initialize the node to create the necessary configuration files

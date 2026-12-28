@@ -115,6 +115,11 @@
   * [📡 Creating a validator](testnet/worrell/creating-a-validator.md)
   * [⌚ State sync](testnet/worrell/state-sync.md)
   * [📬 Updates](testnet/worrell/updates.md)
+* [Yokefellow](testnet/yokefellow/README.md)
+  * [💻 Installation](testnet/yokefellow/installation.md)
+  * [📡 Creating a validator](testnet/yokefellow/creating-a-validator.md)
+  * [⌚ State sync](testnet/yokefellow/state-sync.md)
+  * [📬 Updates](testnet/yokefellow/updates.md)
 
 ## OTHER NETWORKS
 

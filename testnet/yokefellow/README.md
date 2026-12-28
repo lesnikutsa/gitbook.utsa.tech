@@ -16,9 +16,7 @@
 ## Public services
 
 * **Guide (RU)**: [https://teletype.in/@lesnik13utsa/lzqb2i0cFM2](https://teletype.in/@lesnik13utsa/lzqb2i0cFM2)
-* **RPC**:&#x20;
-* **API**:&#x20;
-* **Explorer UTSA**:&#x20;
+* **Explorer UTSA**: [https://explorer.utsa.tech/networks/yokefellow-testnet](https://explorer.utsa.tech/networks/yokefellow-testnet)
 
 
 

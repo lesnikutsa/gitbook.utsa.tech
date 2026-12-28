@@ -26,7 +26,7 @@ Updates are available for information. Boot via State sync or Snapshot to avoid 
 
 ## UPD 🕊 on v1.0.0-testnet.maintenance.1&#x20;
 
-## Update Height: 20000
+## Update Height: 22000
 
 ```shell
 cd $HOME/YokefellowChain/build

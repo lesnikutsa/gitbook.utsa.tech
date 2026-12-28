@@ -45,13 +45,11 @@ go version
 mkdir -p $HOME/go/bin $HOME/YokefellowChain/build
 cd $HOME/YokefellowChain/build
 
-wget -O yokefellow-linux-amd64.tar.gz "https://github.com/Jhinjuju-Yokefellow/YokefellowChain/releases/download/v1.0.0-testnet.maintenance.1/yokefellow-testnet-maintenance-v1-linux-amd64.tar.gz"
-
-echo "2a8a85c009999275dcaf7e993b08015f60356483f58cf5456b7bb7d73d907960  yokefellow-linux-amd64.tar.gz" | sha256sum -c - && \
-tar -xzf yokefellow-linux-amd64.tar.gz
-
-echo "9dec9655be3ecb7c39c9ad261a38123b70d4ed093783d13bdadaad1d0ef5967e  yokefellow-testnet-maintenance-v1-linux-amd64/evmd" | sha256sum -c - && \
-mv yokefellow-testnet-maintenance-v1-linux-amd64/evmd $HOME/go/bin/yokefellowd && \
+wget -O yokefellow-linux-amd64.tar.gz "https://github.com/Jhinjuju-Yokefellow/YokefellowChain/releases/download/v1.0.0-testnet.combined.1/yokefellow-testnet-combined-v1-linux-amd64.tar.gz" && \
+echo "230f53111185b95708aa327f7ed7811f1ea494f3a93d196df9da85a41fd16a94  yokefellow-linux-amd64.tar.gz" | sha256sum -c - && \
+tar -xzf yokefellow-linux-amd64.tar.gz && \
+echo "4b8a6ec63051e7ef58c938c580ce3402da202efdedb4c35359d2821097607581  yokefellow-testnet-combined-v1-linux-amd64/evmd" | sha256sum -c - && \
+mv yokefellow-testnet-combined-v1-linux-amd64/evmd $HOME/go/bin/yokefellowd && \
 chmod 700 $HOME/go/bin/yokefellowd
 
 yokefellowd version --long

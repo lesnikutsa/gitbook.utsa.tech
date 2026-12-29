@@ -45,10 +45,11 @@ go version
 git clone https://github.com/Luggom/Luggom_testnet0A.git $HOME/Luggom
 cd $HOME/Luggom
 
-wget https://github.com/Luggom/Luggom_testnet0A/releases/download/testnet0a-final-1/luggomd-0a-r5.tar.gz
-tar -xzf luggomd-0a-r5.tar.gz luggomd
+wget https://github.com/Luggom/Luggom_testnet0A/releases/download/testnet0a-r5.1/luggomd-0a-r5.1.tar.gz
+tar -xzf luggomd-0a-r5.1.tar.gz luggomd
+
 sha256sum luggomd
-# f31c6fbad782edba1ba8cdedc3cc22061ad2beba275978bf81f300ac9a241c14
+# bf91afed4416c460ba4d75edc614776a8a53104ede60748c6760127915811961
 
 chmod +x luggomd
 mv luggomd $HOME/go/bin/

@@ -19,7 +19,7 @@ description: >-
 
 ### Details
 
-* Networks: Vextaris Testnet
+* Network ChainID: `1618032`
 * Token: VXS (9 decimals)
 * Working directory: `$HOME/.vexidus`
 

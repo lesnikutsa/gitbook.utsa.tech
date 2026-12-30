@@ -148,6 +148,10 @@
   * [🛡️ Monitoring & Security](other-networks/genlayer/monitoring-and-security.md)
   * [⚙️ Useful commands](other-networks/genlayer/useful-commands.md)
   * [💾 Backup & Recovery](other-networks/genlayer/backup-and-recovery.md)
+* [Vextaris (vexidus)](other-networks/vextaris-vexidus/README.md)
+  * [💻 Installation](other-networks/vextaris-vexidus/installation.md)
+  * [📡 Creating a validator](other-networks/vextaris-vexidus/creating-a-validator.md)
+  * [⚙️ Useful commands](other-networks/vextaris-vexidus/useful-commands.md)
 
 ## ARCHIVE
 

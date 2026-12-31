@@ -29,6 +29,21 @@ echo "$ME"
 "$HOME/.local/bin/vexidus" --rpc https://testnet.vextaris.io token balance "$ME" VXS
 ```
 
+Set validator metadata
+
+```bash
+ME=$($HOME/.local/bin/vexidus wallet address \
+  --key-file $HOME/.vexidus/validator.key | awk '/Address \(hex/ {print $NF}')
+
+vexidus --rpc http://127.0.0.1:29933 \
+  --key $HOME/.vexidus/validator.key \
+  stake set-metadata \
+  --from "$ME" \
+  --name "YOUR_MONIKER" \
+  --description "YOUR_DESCRIPTION" \
+  --website "https://your-website.com"
+```
+
 Local network statistics
 
 ```bash
